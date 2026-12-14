@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>سلة التسوق</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+    <a href="index.html" class="logo"><img src="images/Logo.png" alt="Logo.png" width="50"></a>
+
+    <nav style="font-size: 14px; display: flex; font-weight: bold; align-items: center; gap: 15px;">
+
+        <a href="index.html">الرئيسية</a>
+        <a href="shop.html">المتجر</a>
+        <a href="product.html">المنتج</a>
+
+        <div style="border-right: 1px solid #ddd; padding-right: 15px; display: flex; gap: 15px;">
+            <a href="login.html" style="color:#b5803a;">تسجيل الدخول</a>
+            <a href="register.html" style="font-weight:bold;">إنشاء حساب</a>
+        </div>
+
+        <a href="cart.html" style="background:#f4f4f4; padding:5px 12px; border-radius:20px;">
+            سلة الشراء 🛒
+        </a>
+
+    </nav>
+</header>
+
+
+<div class="container">
+
+    <div class="cart-items">
+        <h2>سلة التسوق</h2>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/1.png" alt="product">
+            </div>
+            <div class="product-info">
+                <h3>قميص كتان فاخر</h3>
+                <p>المقاس: L | اللون: أبيض</p>
+                <span class="price">199 ريال</span>
+            </div>
+            <button class="btn-remove">حذف</button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/7.png" alt="product">
+            </div>
+            <div class="product-info">
+                <h3>سروال شتوي </h3>
+                <p>المقاس: XL | اللون: أسود</p>
+                <span class="price">559 ريال</span>
+            </div>
+            <button class="btn-remove">حذف</button>
+        </div>
+
+    </div>
+
+    <div class="summary">
+        <h2>ملخص الطلب</h2>
+
+        <div class="row">
+            <span>عدد المنتجات:</span>
+            <span>2</span>
+        </div>
+
+        <div class="row">
+            <span>المجموع الفرعي:</span>
+            <span>758 ريال</span>
+        </div>
+
+        <div class="row">
+            <span>خصم العروض:</span>
+            <span style="color: green;">-50 ريال</span>
+        </div>
+
+        <div class="row">
+            <span>التوصيل:</span>
+            <span style="color: green;">مجاني</span>
+        </div>
+
+        <div class="row">
+            <span>الضريبة (15%):</span>
+            <span>101 ريال</span>
+        </div>
+
+        <div class="row total-row">
+            <span>الإجمالي النهائي:</span>
+            <span>809 ريال</span>
+        </div>
+
+        <button class="btn-checkout">إتمام عملية الشراء</button>
+
+        <p style="font-size: 12px; color: #888; text-align: center; margin-top: 10px;">
+            الدفع الآمن مضمون 100%
+        </p>
+
+        <p style="font-size: 12px; color: #888; text-align: center;">
+            يدعم: مدى - فيزا - Apple Pay
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    <div class="footer-col">
+        <h5>عن المتجر</h5>
+        <p>نقدم أفضل الملابس العصرية بجودة عالية وأسعار مناسبة.</p>
+    </div>
+
+    <div class="footer-col">
+        <h5>روابط</h5>
+        <ul>
+            <li>من نحن</li>
+            <li>سياسة الإرجاع</li>
+            <li>تواصل معنا</li>
+        </ul>
+    </div>
+
+    <div class="footer-col">
+        <h5>تواصل</h5>
+        <p>الرياض - السعودية</p>
+        <p>واتساب: 05xxxxxxx</p>
+    </div>
+</footer>
+</body>
+
+
+</html>
